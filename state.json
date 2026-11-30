@@ -1,16 +1,30 @@
 {
   "meta": {
-    "lastWeeklyRunAt": "2026-11-23T10:40:01.565Z"
+    "lastWeeklyRunAt": "2026-11-30T21:17:33.833Z"
   },
   "questions": {
     "q_test1": {
-      "lastCheckedAt": "2026-11-23T10:40:01.601Z",
+      "lastCheckedAt": "2026-11-30T21:17:33.853Z",
       "lastUpdateAt": "2026-07-16T15:22:58.819Z",
       "currentAnswer": "No",
       "currentSummary": "No",
       "status": "UNCHANGED",
       "lastError": null,
       "history": [
+        {
+          "checkedAt": "2026-11-30T21:17:33.853Z",
+          "answer": "No",
+          "summary": "No",
+          "sources": [
+            {
+              "title": "Loyalty Logic: The Finance Tech Company Building Its Own Airport Lounges With Plaza Premium Group",
+              "url": "https://simpleflying.com/finance-tech-company-building-own-airport-lounges-plaza-premium-group/"
+            }
+          ],
+          "changed": false,
+          "changeReason": "No change - still \"No\".",
+          "errorMessage": null
+        },
         {
           "checkedAt": "2026-11-23T10:40:01.601Z",
           "answer": "No",
@@ -271,140 +285,6 @@
           "changed": false,
           "changeReason": "Check failed before an answer could be produced.",
           "errorMessage": "Research failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"'claude-haiku-4-5-20251001' does not support programmatic tool calling. The following tools have `allowed_callers` that require it: web_search. Explicitly set `allowed_callers=[\\\"direct\\\"]` on these tools, or use a model that supports programmatic tool calling.\"},\"request_id\":\"req_011Cd5x74zdAphbWUMco3TuR\"}"
-        },
-        {
-          "checkedAt": "2026-07-16T09:43:13.044Z",
-          "answer": "The situation remains unchanged from the last known answer. I have sufficient confirmation.\n\nNo Revolut partnership with a specific Tel Aviv (Ben Gurion) airport lounge has been announced, so the situation is unchanged.  Revolut has switched its airport lounge access partner from DragonPass to LoungeKey , and customers can still book access through that third-party lounge network rather than through any Revolut-specific Tel Aviv lounge. The only recent Ben Gurion lounge development is unrelated to Revolut:  a new Jetex lounge has opened at Ben Gurion, offering good news for Israeli Amex cardholders but not for Americans .",
-          "summary": "Still no Revolut partnership with a Tel Aviv airport lounge",
-          "sources": [
-            {
-              "title": "Lounges | Revolut United Kingdom",
-              "url": "https://www.revolut.com/lounges/"
-            },
-            {
-              "title": "Lounges",
-              "url": "https://www.iaa.gov.il/en/airports/ben-gurion/lounges/"
-            },
-            {
-              "title": "Ben Gurion Airport Lounges - Complete Guide | TLV Flights",
-              "url": "https://www.tlvflights.com/en/magazine/airport-lounges/"
-            },
-            {
-              "title": "Tel Aviv Airport Lounges (TLV)",
-              "url": "https://www.telaviv-airport.com/lounges.php"
-            },
-            {
-              "title": "Tel Aviv - Ben Gurion Int'l Airport Lounges | Executive Airport Lounge",
-              "url": "https://www.bookfhr.com/airport-lounges/tel-aviv-ben-gurion-intl-airport-lounges/"
-            },
-            {
-              "title": "Ben Gurion Airport TLV Lounges - TLV Airport Guide and lounges. | Priority Pass",
-              "url": "https://my.prioritypass.com/en-GB/lounges/israel/ben-gurion"
-            },
-            {
-              "title": "Lounge Review: Dan Lounge in Ben Gurion Airport, Tel Aviv - NerdWallet",
-              "url": "https://www.nerdwallet.com/travel/learn/lounge-review-dan-lounge-in-tel-aviv-international-airport"
-            },
-            {
-              "title": "Dan Lounge C at Ben Gurion Airport in Tel Aviv",
-              "url": "https://www.executivelounges.com/airport-lounges/tel-aviv-ben-gurion-airport-dan-lounge-c"
-            },
-            {
-              "title": "Does Ben Gurion Airport Have a Lounge for Travelers?",
-              "url": "https://platinum-aviation.com/blog/does-ben-gurion-airport-have-a-lounge/"
-            },
-            {
-              "title": "Revolut \"ditches\" DragonPass and switches to Lounge Key: rooms increase, but some goodies are lost - The Flight Club",
-              "url": "https://www.theflightclub.it/en/2026/05/revolut-dumps-dragonpass-and-switches-to-lounge-key-italian-travelers-lose-mxp-premium/"
-            },
-            {
-              "title": "Revolut | LoungeKey Single Use Pass",
-              "url": "https://portal.loungekey.com/en/revolut/"
-            },
-            {
-              "title": "FAQ | LoungeKey Single Use Pass",
-              "url": "https://portal.loungekey.com/en/revolut/faq/"
-            },
-            {
-              "title": "How do I purchase an airport lounge pass? | Revolut United States",
-              "url": "https://help.revolut.com/en-US/help/app-features/accessing-airport-lounges/purchasing-a-lounge-pass/"
-            },
-            {
-              "title": "Revolut launches new 'Ultra' card plan with unlimited lounge access - Point Hacks",
-              "url": "https://www.pointhacks.com.au/revolut-ultra-card-plan-unlimited-lounge-access/"
-            },
-            {
-              "title": "Conditions of Use | LoungeKey Single Use Pass",
-              "url": "https://portal.loungekey.com/en/revolut/conditions-of-use/"
-            },
-            {
-              "title": "Contact Us | LoungeKey Single Use Pass",
-              "url": "https://portal.loungekey.com/en/revolut/contact-us/"
-            },
-            {
-              "title": "Revolut Lounge Pass Terms and Conditions | PDF | Banks | Contractual Term",
-              "url": "https://www.scribd.com/document/854372275/airport-lounges-065aed8c-0-0-3-1730887590-en"
-            },
-            {
-              "title": "Tel Aviv Ben Gurion Airport (TLV)",
-              "url": "https://www.aspirelounges.com/airports/tel-aviv-ben-gurion-airport/"
-            },
-            {
-              "title": "New Jetex Lounge at Ben Gurion: Good News for Israeli Amex Cardholders, Not So Much for Americans • YeahThatsKosher",
-              "url": "https://yeahthatskosher.com/2026/05/new-jetex-lounge-at-ben-gurion-good-news-for-israeli-amex-cardholders-not-so-much-for-americans/"
-            },
-            {
-              "title": "Ben Gurion Airport Guide | Aero VIP",
-              "url": "https://www.vipbengurion.com/en/ben-gurion-airport-guide/"
-            },
-            {
-              "title": "VIP Exclusively for you – Aero VIP",
-              "url": "https://www.vipbengurion.com/en/vip-for-special-travelers/"
-            },
-            {
-              "title": "Aspire Lounges | Tel Aviv (TLV) Airport Lounge",
-              "url": "https://www.aspirelounges.com/airport-lounges/tel-aviv-ben-gurion-airport-aspire-lounge/"
-            },
-            {
-              "title": "Do you get free airport lounge with Revolut?",
-              "url": "https://www.citizendailypost.com/faq/do-you-get-free-airport-lounge-with-revolut"
-            },
-            {
-              "title": "Lounges | Revolut Netherlands",
-              "url": "https://www.revolut.com/en-NL/lounges/"
-            },
-            {
-              "title": "Heathrow Airport Lounge | Book Airport Lounges",
-              "url": "https://www.revolut.com/travel/heathrow-airport-lounge/"
-            },
-            {
-              "title": "Lounges | Revolut Ireland",
-              "url": "https://www.revolut.com/en-IE/lounges/"
-            },
-            {
-              "title": "Lounges | Revolut Sweden",
-              "url": "https://www.revolut.com/en-SE/lounges/"
-            },
-            {
-              "title": "Lounges | Revolut Finland",
-              "url": "https://www.revolut.com/en-FI/lounges/"
-            },
-            {
-              "title": "Lounges | Revolut Greece",
-              "url": "https://www.revolut.com/en-GR/lounges/"
-            },
-            {
-              "title": "Lounges | Revolut Austria",
-              "url": "https://www.revolut.com/en-AT/lounges/"
-            },
-            {
-              "title": "How can I access airport lounges with Revolut? - Ask and Answer - Glarity",
-              "url": "https://askai.glarity.app/search/How-can-I-access-airport-lounges-with-Revolut"
-            }
-          ],
-          "changed": false,
-          "changeReason": "Both answers convey the same underlying facts—no Revolut Tel Aviv lounge partnership, the DragonPass-to-LoungeKey switch, and the unrelated Jetex/Amex lounge—with only wording differences.",
-          "errorMessage": null
         }
       ]
     },
