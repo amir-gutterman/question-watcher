@@ -1,16 +1,30 @@
 {
   "meta": {
-    "lastWeeklyRunAt": "2026-11-30T21:17:33.833Z"
+    "lastWeeklyRunAt": "2026-12-07T21:46:49.917Z"
   },
   "questions": {
     "q_test1": {
-      "lastCheckedAt": "2026-11-30T21:17:33.853Z",
+      "lastCheckedAt": "2026-12-07T21:46:49.949Z",
       "lastUpdateAt": "2026-07-16T15:22:58.819Z",
       "currentAnswer": "No",
       "currentSummary": "No",
       "status": "UNCHANGED",
       "lastError": null,
       "history": [
+        {
+          "checkedAt": "2026-12-07T21:46:49.949Z",
+          "answer": "No",
+          "summary": "No",
+          "sources": [
+            {
+              "title": "Loyalty Logic: The Finance Tech Company Building Its Own Airport Lounges With Plaza Premium Group",
+              "url": "https://simpleflying.com/finance-tech-company-building-own-airport-lounges-plaza-premium-group/"
+            }
+          ],
+          "changed": false,
+          "changeReason": "No change - still \"No\".",
+          "errorMessage": null
+        },
         {
           "checkedAt": "2026-11-30T21:17:33.853Z",
           "answer": "No",
@@ -276,15 +290,6 @@
           "changed": true,
           "changeReason": "Answer changed from \"The situation remains unchanged from the last known answer. I have sufficient confirmation.\n\nNo Revolut partnership with a specific Tel Aviv (Ben Gurion) airport lounge has been announced, so the situation is unchanged.  Revolut has switched its airport lounge access partner from DragonPass to LoungeKey , and customers can still book access through that third-party lounge network rather than through any Revolut-specific Tel Aviv lounge. The only recent Ben Gurion lounge development is unrelated to Revolut:  a new Jetex lounge has opened at Ben Gurion, offering good news for Israeli Amex cardholders but not for Americans .\" to \"No\".",
           "errorMessage": null
-        },
-        {
-          "checkedAt": "2026-07-16T15:11:29.989Z",
-          "answer": "",
-          "summary": "",
-          "sources": [],
-          "changed": false,
-          "changeReason": "Check failed before an answer could be produced.",
-          "errorMessage": "Research failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"'claude-haiku-4-5-20251001' does not support programmatic tool calling. The following tools have `allowed_callers` that require it: web_search. Explicitly set `allowed_callers=[\\\"direct\\\"]` on these tools, or use a model that supports programmatic tool calling.\"},\"request_id\":\"req_011Cd5x74zdAphbWUMco3TuR\"}"
         }
       ]
     },
